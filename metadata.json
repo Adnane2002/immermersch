@@ -1,0 +1,6 @@
+{
+  "name": "immermensch",
+  "description": "immermensch — Always Human. Independent streetwear house exploring human resilience and healing from past scars in the heart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
